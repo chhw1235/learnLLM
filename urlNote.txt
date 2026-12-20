@@ -1,0 +1,15 @@
+[한국어판 - 밑바닥부터 만들면서 배우는 LLM (길벗, 2025)]
+예제 코드        https://github.com/rickiepark/llm-from-scratch
+정오표/도서지원  https://tensorflow.blog/llm-from-scratch/
+유튜브 해설영상  https://www.youtube.com/playlist?list=PLJN246lAkhQhgakhcxz-5GwG_NYuJgSv1
+인프런 강의(유료) https://inf.run/wQDh8
+
+[원서 - Build a Large Language Model (From Scratch), Manning]
+저자 공식 코드   https://github.com/rasbt/LLMs-from-scratch
+설치 안내        https://github.com/rasbt/LLMs-from-scratch/tree/main/setup
+도서 페이지      https://www.manning.com/books/build-a-large-language-model-from-scratch
+원서 정오표      https://www.manning.com/downloads/2815
+저자 라이브코딩  https://www.youtube.com/playlist?list=PLQRyiBCWmqp5twpd8Izmaxu5XRkxd5yC-
+
+[5장 참고 - GPT-2 가중치를 TensorFlow 없이 불러오기]
+https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/02_alternative_weight_loading
