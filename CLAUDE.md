@@ -12,6 +12,8 @@ Sebastian Raschka의 **『Build a Large Language Model (From Scratch)』**(한�
 
 - [practice/](practice/): 실습 코드를 두는 폴더입니다. 파일 이름은 해당 실습의 주제를 따릅니다.
   - [practice/SimpleTokenizerV1.py](practice/SimpleTokenizerV1.py): 2장 텍스트 토큰화(2.2~2.3절) 실습입니다. `the-verdict.txt`(단편 소설)가 없으면 내려받고, 정규식으로 토큰을 분리하고(4690개), 어휘 사전을 만든 뒤(1130개), `SimpleTokenizerV1` 클래스의 `encode`/`decode`를 테스트합니다.
+  - [practice/SimpleTokenizerV2.py](practice/SimpleTokenizerV2.py): 2.4절 특수 토큰 실습입니다. 어휘 사전 끝에 `<|endoftext|>`, `<|unk|>`를 추가하고(1132개), 사전에 없는 단어를 `<|unk|>`로 바꾸는 `SimpleTokenizerV2`를 테스트합니다.
+- [notes.md](notes.md): 학습 노트입니다. 현재 진도, 날짜별로 공부한 내용, 대화에서 정리한 설명이 있습니다. **대화를 시작할 때 먼저 읽고**, 공부를 마칠 때 그날 내용을 추가합니다.
 
 코드의 주석은 한국어로 작성하며, 책의 쪽수나 절 번호(예: `121 page`, `2.3 section`)와 책에 나온 기대 출력값(예: `# 4690`, `# 1130`)을 함께 적습니다. 코드를 추가하거나 수정할 때도 이 방식을 따릅니다.
 
@@ -47,3 +49,5 @@ Sebastian Raschka의 **『Build a Large Language Model (From Scratch)』**(한�
 
 - 학습용 저장소이므로 개념은 책의 장과 절을 기준으로 설명하고, 이름과 구조도 책을 따릅니다(`SimpleTokenizerV1`, `V2`, `GPTDatasetV1` 등). 임의로 리팩터링하지 않습니다.
 - 사용자가 요청하지 않는 한, 현재 진도보다 앞선 내용으로 코드를 "고치지" 않습니다.
+- "오늘 공부한 내용"처럼 학습 내용을 리스트로 물으면 **항목 제목만 짧게** 나열합니다. 설명, 코드, 하위 항목은 붙이지 않고, 사용자가 특정 항목을 물을 때만 자세히 설명합니다.
+- 사용자가 Python 코드를 Java로 1:1 대응해 달라고 요청한 적이 있습니다. Python 문법을 설명할 때 Java와 비교하는 방법도 쓸 수 있습니다.
