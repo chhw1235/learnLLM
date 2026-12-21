@@ -39,7 +39,7 @@ print(f"y:      {y}")
 # y:      [4920, 2241, 287, 257]
 
 
-#####################3. 한 번에 하나씩 예측하는 과정 보기
+#3. 한 번에 하나씩 예측하는 과정 보기
 # 앞의 토큰들(context)을 보고 다음 토큰(desired)을 맞히는 문제가 context_size개 들어 있다.
 for i in range(1, context_size+1):
     context = enc_sample[:i]
