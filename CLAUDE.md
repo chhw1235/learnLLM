@@ -13,6 +13,8 @@ Sebastian Raschka의 **『Build a Large Language Model (From Scratch)』**(한�
 - [practice/](practice/): 실습 코드를 두는 폴더입니다. 파일 이름은 해당 실습의 주제를 따릅니다.
   - [practice/SimpleTokenizerV1.py](practice/SimpleTokenizerV1.py): 2장 텍스트 토큰화(2.2~2.3절) 실습입니다. `the-verdict.txt`(단편 소설)가 없으면 내려받고, 정규식으로 토큰을 분리하고(4690개), 어휘 사전을 만든 뒤(1130개), `SimpleTokenizerV1` 클래스의 `encode`/`decode`를 테스트합니다.
   - [practice/SimpleTokenizerV2.py](practice/SimpleTokenizerV2.py): 2.4절 특수 토큰 실습입니다. 어휘 사전 끝에 `<|endoftext|>`, `<|unk|>`를 추가하고(1132개), 사전에 없는 단어를 `<|unk|>`로 바꾸는 `SimpleTokenizerV2`를 테스트합니다.
+  - [practice/BytePairEncoding.py](practice/BytePairEncoding.py): 2.5절 바이트 페어 인코딩 실습입니다. `tiktoken`의 GPT-2 토크나이저로 인코딩·디코딩하고, 연습문제 2.1(`"Akwirw ier"`를 조각으로 나누고 복원하기)을 풉니다.
+  - [practice/SlidingWindow.py](practice/SlidingWindow.py): 2.6절 슬라이딩 윈도 실습입니다. 입력과 한 칸 민 타깃 쌍을 만들고, `GPTDatasetV1`과 `create_dataloader_v1`으로 데이터 로더를 테스트합니다. 실행할 때마다 `the-verdict.txt`를 새로 내려받습니다.
 - [notes.md](notes.md): 학습 노트입니다. 현재 진도, 날짜별로 공부한 내용, 대화에서 정리한 설명이 있습니다. **대화를 시작할 때 먼저 읽고**, 공부를 마칠 때 그날 내용을 추가합니다.
 
 코드의 주석은 한국어로 작성하며, 책의 쪽수나 절 번호(예: `121 page`, `2.3 section`)와 책에 나온 기대 출력값(예: `# 4690`, `# 1130`)을 함께 적습니다. 코드를 추가하거나 수정할 때도 이 방식을 따릅니다.
