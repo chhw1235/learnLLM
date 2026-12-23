@@ -15,6 +15,7 @@ Sebastian Raschka의 **『Build a Large Language Model (From Scratch)』**(한�
   - [practice/SimpleTokenizerV2.py](practice/SimpleTokenizerV2.py): 2.4절 특수 토큰 실습입니다. 어휘 사전 끝에 `<|endoftext|>`, `<|unk|>`를 추가하고(1132개), 사전에 없는 단어를 `<|unk|>`로 바꾸는 `SimpleTokenizerV2`를 테스트합니다.
   - [practice/BytePairEncoding.py](practice/BytePairEncoding.py): 2.5절 바이트 페어 인코딩 실습입니다. `tiktoken`의 GPT-2 토크나이저로 인코딩·디코딩하고, 연습문제 2.1(`"Akwirw ier"`를 조각으로 나누고 복원하기)을 풉니다.
   - [practice/SlidingWindow.py](practice/SlidingWindow.py): 2.6절 슬라이딩 윈도 실습입니다. 입력과 한 칸 민 타깃 쌍을 만들고, `GPTDatasetV1`과 `create_dataloader_v1`으로 데이터 로더를 테스트합니다. 실행할 때마다 `the-verdict.txt`를 새로 내려받습니다.
+  - [practice/TokenEmbedding.py](practice/TokenEmbedding.py): 2.7절 토큰 임베딩 실습입니다. `torch.nn.Embedding(6, 3)`으로 임베딩 층을 만들고, 토큰 ID `[2, 3, 5, 1]`을 4×3 벡터로 바꿉니다.
 - [notes.md](notes.md): 학습 노트입니다. 현재 진도, 날짜별로 공부한 내용, 대화에서 정리한 설명이 있습니다. **대화를 시작할 때 먼저 읽고**, 공부를 마칠 때 그날 내용을 추가합니다.
 
 코드의 주석은 한국어로 작성하며, 책의 쪽수나 절 번호(예: `121 page`, `2.3 section`)와 책에 나온 기대 출력값(예: `# 4690`, `# 1130`)을 함께 적습니다. 코드를 추가하거나 수정할 때도 이 방식을 따릅니다.
@@ -52,4 +53,5 @@ Sebastian Raschka의 **『Build a Large Language Model (From Scratch)』**(한�
 - 학습용 저장소이므로 개념은 책의 장과 절을 기준으로 설명하고, 이름과 구조도 책을 따릅니다(`SimpleTokenizerV1`, `V2`, `GPTDatasetV1` 등). 임의로 리팩터링하지 않습니다.
 - 사용자가 요청하지 않는 한, 현재 진도보다 앞선 내용으로 코드를 "고치지" 않습니다.
 - "오늘 공부한 내용"처럼 학습 내용을 리스트로 물으면 **항목 제목만 짧게** 나열합니다. 설명, 코드, 하위 항목은 붙이지 않고, 사용자가 특정 항목을 물을 때만 자세히 설명합니다.
+- 코드를 한 줄씩 설명해 달라고 하면 각 줄이 **무엇을 하는지**와 **왜 필요한지**(LLM 학습 흐름에서의 목적)를 함께 설명합니다.
 - 사용자가 Python 코드를 Java로 1:1 대응해 달라고 요청한 적이 있습니다. Python 문법을 설명할 때 Java와 비교하는 방법도 쓸 수 있습니다.
