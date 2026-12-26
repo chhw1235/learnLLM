@@ -16,6 +16,8 @@ Sebastian Raschka의 **『Build a Large Language Model (From Scratch)』**(한�
   - [practice/BytePairEncoding.py](practice/BytePairEncoding.py): 2.5절 바이트 페어 인코딩 실습입니다. `tiktoken`의 GPT-2 토크나이저로 인코딩·디코딩하고, 연습문제 2.1(`"Akwirw ier"`를 조각으로 나누고 복원하기)을 풉니다.
   - [practice/SlidingWindow.py](practice/SlidingWindow.py): 2.6절 슬라이딩 윈도 실습입니다. 입력과 한 칸 민 타깃 쌍을 만들고, `GPTDatasetV1`과 `create_dataloader_v1`으로 데이터 로더를 테스트합니다. 실행할 때마다 `the-verdict.txt`를 새로 내려받습니다.
   - [practice/TokenEmbedding.py](practice/TokenEmbedding.py): 2.7절 토큰 임베딩 실습입니다. `torch.nn.Embedding(6, 3)`으로 임베딩 층을 만들고, 토큰 ID `[2, 3, 5, 1]`을 4×3 벡터로 바꿉니다.
+  - [practice/PositionalEncoding.py](practice/PositionalEncoding.py): 2.8절 단어 위치 인코딩 실습입니다. 토큰 임베딩(50257×256)과 위치 임베딩(4×256)을 더해 입력 임베딩 `[8, 4, 256]`을 만듭니다. 임베딩 값은 난수라서 책과 모양만 비교합니다.
+  - [practice/SimpleSelfAttention.py](practice/SimpleSelfAttention.py): 3.3절 훈련 가능한 가중치가 없는 셀프 어텐션 실습입니다. 단어 6개(3차원)로 어텐션 점수(점곱), 어텐션 가중치(소프트맥스), 문맥 벡터(가중합)를 구하고, 행렬 곱셈으로 모든 단어에 대해 한 번에 계산합니다.
 - [notes.md](notes.md): 학습 노트입니다. 현재 진도, 날짜별로 공부한 내용, 대화에서 정리한 설명이 있습니다. **대화를 시작할 때 먼저 읽고**, 공부를 마칠 때 그날 내용을 추가합니다.
 
 코드의 주석은 한국어로 작성하며, 책의 쪽수나 절 번호(예: `121 page`, `2.3 section`)와 책에 나온 기대 출력값(예: `# 4690`, `# 1130`)을 함께 적습니다. 코드를 추가하거나 수정할 때도 이 방식을 따릅니다.
